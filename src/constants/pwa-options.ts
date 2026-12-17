@@ -17,9 +17,7 @@ const manifest: Partial<ManifestOptions> = {
 };
 
 const pwaOptions: Partial<VitePWAOptions> = {
-  base: "/",
-  strategies: "generateSW",
-  registerType: "autoUpdate",
+  registerType: "prompt",
   includeAssets: ["favicon.ico", "robots.txt", "apple-touch-icon.png"],
   manifest,
   workbox: {
