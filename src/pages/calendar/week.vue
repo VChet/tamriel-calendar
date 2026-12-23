@@ -4,7 +4,7 @@
     <ul v-if="week" class="days">
       <li v-for="day in week.days" :key="day.index" :style="day.styles">
         <calendar-day
-          v-wave
+          v-ripple
           :day="day.date"
           :active="selectedDay?.dayName === day.dayName"
           :event="day.hasEvent"

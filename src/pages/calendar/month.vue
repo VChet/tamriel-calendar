@@ -1,6 +1,6 @@
 <template>
   <section class="month-view">
-    <button v-show="isPreviousMonthAvailable" v-wave class="month-view__previous" @click="prependMonth">
+    <button v-show="isPreviousMonthAvailable" v-ripple class="month-view__previous" @click="prependMonth">
       {{ $t("calendarPage.previousMonth") }}
     </button>
     <transition-group name="fade">
@@ -15,7 +15,7 @@
             <router-link v-if="day.hasEvent" :to="composeEventLink(day)">
               <calendar-day :day="day.date" :event="day.hasEvent" />
             </router-link>
-            <calendar-day v-else v-wave :day="day.date" />
+            <calendar-day v-else v-ripple :day="day.date" />
           </li>
         </ul>
       </div>

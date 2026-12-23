@@ -4,7 +4,7 @@
       <ul>
         <li v-for="{ key, title, pages, iconComponent } in tabs" :key>
           <router-link
-            v-wave
+            v-ripple
             :to="{ name: pages[0] }"
             class="nav-tab"
             :class="{ 'nav-tab--active': pages.includes(currentRoute) }"

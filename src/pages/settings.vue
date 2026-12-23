@@ -20,25 +20,25 @@
           </label>
         </li>
         <li>
-          <a v-wave href="https://www.behance.net/gallery/110895975/Tamriel-Calendar-Mobile-App">
+          <a v-ripple href="https://www.behance.net/gallery/110895975/Tamriel-Calendar-Mobile-App">
             <icon-brand-behance />
             {{ $t("settingsPage.design") }}
           </a>
         </li>
         <li>
-          <a v-wave :href="$t('settingsPage.tgChannelUrl')">
+          <a v-ripple :href="$t('settingsPage.tgChannelUrl')">
             <icon-brand-telegram />
             {{ $t('settingsPage.tgChannel') }}
           </a>
         </li>
         <li>
-          <a v-wave href="https://github.com/VChet/tamriel-calendar">
+          <a v-ripple href="https://github.com/VChet/tamriel-calendar">
             <icon-brand-github />
             {{ $t("settingsPage.appVersion") }}: {{ VITE_GIT_COMMIT_SHA }} - {{ commitDate }}
           </a>
         </li>
         <li v-if="needRefresh">
-          <button v-wave class="link" type="button" @click="updateServiceWorker(true)">
+          <button v-ripple class="link" type="button" @click="updateServiceWorker()">
             {{ $t("settingsPage.update") }}
           </button>
         </li>

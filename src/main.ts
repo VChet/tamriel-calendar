@@ -1,5 +1,5 @@
 import { createApp } from "vue";
-import VWave from "v-wave";
+import MaterialRipple from "@material-ripple/vue";
 import {
   SCROLL_RESTORATION_CAPTURE_DEFAULT,
   SCROLL_RESTORATION_RESTORE_DEFAULT,
@@ -20,5 +20,5 @@ createApp(App)
   })
   .use(router)
   .use(head)
-  .use(VWave, {})
+  .use(MaterialRipple)
   .mount("#app");
